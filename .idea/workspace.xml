@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="0eef4435-c34c-4c81-a786-7d2b1234058d" name="Changes" comment="f">
+      <change afterPath="$PROJECT_DIR$/.idea/aws.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/BUILD_INSTRUCTIONS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ERROR_FIXES_SUMMARY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/FIXED_BEHAVIOR_EXAMPLES.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MAGIC_SYSTEM_GUIDE.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/STAFF_FIX_SUMMARY.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/epicworldcore.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/EpicWorldCore.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/commands/EpicWorldCoreCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/config/ConfigManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/listeners/BlockListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/listeners/EntityListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/listeners/PlayerListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/listeners/WorldReactionListener.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/BossManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/CombatMagicManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/CraftingManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/DungeonManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/EnergyManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/LevelManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/MagicManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/RitualManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/RuneManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/ScoreboardManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/SpecializationManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/StaffManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/managers/VisualEffectsManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/tasks/AIEntityTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/tasks/DynamicWorldTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/tasks/ScoreboardUpdateTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/tasks/StaffParticleTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/fx_moli/epicworldcore/utils/Permissions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/config.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/plugin.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/EpicWorldCore.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/commands/EpicWorldCoreCommand.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/config/ConfigManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/listeners/BlockListener.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/listeners/EntityListener.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/listeners/PlayerListener.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/listeners/WorldReactionListener.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/BossManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/BossManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/BossManager$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/BossManager$BossPhase.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/BossManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$5.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$6.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$7.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$8.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$CombatMode.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager$MagicEffect.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CombatMagicManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CraftingManager$MagicalRecipe.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/CraftingManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/DungeonManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/DungeonManager$DungeonInstance.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/DungeonManager$DungeonType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/DungeonManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/EnergyManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/EnergyManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/EnergyManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager$Ability.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager$PlayerLevel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager$SkillType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/LevelManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$3.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$4.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$5.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$6.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$7.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager$8.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/MagicManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RitualManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RitualManager$ActiveRitual.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RitualManager$RitualType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RitualManager$StaffEnchantment.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RitualManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RuneManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RuneManager$RuneType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/RuneManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/ScoreboardManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/SpecializationManager$PlayerSpecialization.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/SpecializationManager$Specialization.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/SpecializationManager$Talent.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/SpecializationManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/StaffManager$StaffType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/StaffManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/VisualEffectsManager$1.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/VisualEffectsManager$2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/VisualEffectsManager$CastChannel.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/VisualEffectsManager$CastType.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/managers/VisualEffectsManager.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/tasks/AIEntityTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/tasks/DynamicWorldTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/tasks/ScoreboardUpdateTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/tasks/StaffParticleTask.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/com/fx_moli/epicworldcore/utils/Permissions.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/config.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/classes/plugin.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="36FNVlac6FQVZeuZZNAmXy7VGEf" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.EpicWorldCore [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.EpicWorldCore.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ChatTagsLlmMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ClientConfigCleanupMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyAccountHistoryMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyAccountsIdsRefresh&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyAssignOrphanedChatsToActiveAccount&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyConvertUrlToCodebaseName&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyHistoryLlmMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyMigrateChatHistory-v2&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.CodyProjectSettingsMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.DeprecatedChatLlmMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ToggleCodyToolWindowAfterMigration&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
+  <component name="RunDashboard">
+    <option name="configurationTypes">
+      <set>
+        <option value="MavenRunConfiguration" />
+      </set>
+    </option>
+    <option name="configurationStatuses">
+      <map>
+        <entry key="MavenRunConfiguration">
+          <value>
+            <map>
+              <entry key="EpicWorldCore" value="FAILED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="EpicWorldCore" type="MavenRunConfiguration" factoryName="Maven" nameIsGenerated="true">
+      <MavenSettings>
+        <option name="myGeneralSettings" />
+        <option name="myRunnerSettings" />
+        <option name="myRunnerParameters">
+          <MavenRunnerParameters>
+            <option name="cmdOptions" />
+            <option name="profiles">
+              <set />
+            </option>
+            <option name="goals">
+              <list />
+            </option>
+            <option name="multimoduleDir" />
+            <option name="pomFileName" />
+            <option name="profilesMap">
+              <map />
+            </option>
+            <option name="projectsCmdOptionValues">
+              <list />
+            </option>
+            <option name="resolveToWorkspace" value="false" />
+            <option name="workingDirPath" value="$PROJECT_DIR$" />
+          </MavenRunnerParameters>
+        </option>
+      </MavenSettings>
+      <extension name="software.aws.toolkits.jetbrains.core.execution.JavaAwsConnectionExtension">
+        <option name="credential" />
+        <option name="region" />
+        <option name="useCurrentConnection" value="false" />
+      </extension>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="0eef4435-c34c-4c81-a786-7d2b1234058d" name="Changes" comment="" />
+      <created>1764598388835</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1764598388835</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="f" />
+    <option name="LAST_COMMIT_MESSAGE" value="f" />
+  </component>
+</project>

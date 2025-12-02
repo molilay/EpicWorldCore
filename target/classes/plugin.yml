@@ -1,0 +1,65 @@
+name: EpicWorldCore
+version: 1.0.0
+main: com.fx_moli.epicworldcore.EpicWorldCore
+api-version: 1.21
+author: FX_MOLI
+description: Epic dynamic world plugin with energy, dungeons, bosses, magic, and runes.
+
+commands:
+  epicworldcore:
+    description: Main command for EpicWorldCore
+    usage: /<command> [help|reload]
+    permission: epicworldcore.command
+    aliases: [ewc]
+  energy:
+    description: Manage your energy and level
+    usage: /<command> [info|level|charge]
+    permission: epicworldcore.energy.use
+  dungeon:
+    description: Enter or manage dungeons
+    usage: /<command> [enter|list|create]
+    permission: epicworldcore.dungeon.enter
+  boss:
+    description: Summon or manage bosses
+    usage: /<command> [summon|list]
+    permission: epicworldcore.boss.summon
+  magic:
+    description: Use magic spells
+    usage: /<command> [fireball|teleport|shield|lightning|heal|frostnova|winddash|cooldowns]
+    permission: epicworldcore.magic.use
+  rune:
+    description: Manage magical runes
+    usage: /<command> [info|random|give|clear]
+    permission: epicworldcore.magic.use
+  staff:
+    description: Manage magical staffs
+    usage: /<command> [info|list|upgrade|give]
+    permission: epicworldcore.magic.use
+  craft:
+    description: Magical crafting system
+    usage: /<command> [guide|recipes]
+    permission: epicworldcore.magic.use
+  combat:
+    description: Combat magic system
+    usage: /<command> [info|mode|spell]
+    permission: epicworldcore.magic.use
+
+permissions:
+  epicworldcore.admin:
+    description: Allows admin access to all features
+    default: op
+  epicworldcore.command:
+    description: Allows using main command
+    default: op
+  epicworldcore.energy.use:
+    description: Allows using energy system
+    default: true
+  epicworldcore.dungeon.enter:
+    description: Allows entering dungeons
+    default: true
+  epicworldcore.boss.summon:
+    description: Allows summoning bosses
+    default: op
+  epicworldcore.magic.use:
+    description: Allows using magic and runes
+    default: true

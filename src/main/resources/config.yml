@@ -1,0 +1,575 @@
+# ========================================
+# EpicWorldCore Configuration
+# Author: FX_MOLI
+# Version: 1.0.0
+# Paper: 1.21.8+
+# ========================================
+
+# Основные настройки плагина
+general:
+  # Включить отладочные сообщения
+  debug: false
+
+  # Включение/отключение основных систем
+  enable-dynamic-world: true
+  enable-energy-system: true
+  enable-dungeons: true
+  enable-bosses: true
+  enable-magic: true
+  enable-runes: true
+  enable-world-reactions: true
+
+  # Автосохранение данных игроков (в минутах)
+  auto-save-interval: 5
+
+  # Максимальное количество игроков для обработки за тик
+  max-players-per-tick: 10
+
+# ========================================
+# СИСТЕМА ЭНЕРГИИ
+# ========================================
+energy-system:
+  # Базовая максимальная энергия (уровень 1)
+  base-max-energy: 1000
+
+  # Прибавка энергии за каждый уровень
+  energy-per-level: 50
+
+  # Базовая скорость восстановления энергии в секунду
+  base-recharge-rate: 10
+
+  # Прибавка скорости восстановления за уровень
+  recharge-bonus-per-level: 2
+
+  # Опыт необходимый для повышения уровня (базовое значение)
+  base-exp-required: 100
+
+  # Множитель опыта для каждого уровня
+  exp-multiplier: 1.0
+
+  # Максимальный уровень энергии (0 = без ограничений)
+  max-level: 50
+
+  # Награды за добычу блоков
+  mining-rewards:
+    ANCIENT_DEBRIS:
+      energy: 50
+      exp: 25
+    DIAMOND_ORE:
+      energy: 20
+      exp: 10
+    DEEPSLATE_DIAMOND_ORE:
+      energy: 25
+      exp: 12
+    EMERALD_ORE:
+      energy: 30
+      exp: 15
+    NETHER_QUARTZ_ORE:
+      energy: 15
+      exp: 8
+
+# ========================================
+# МАГИЧЕСКАЯ СИСТЕМА
+# ========================================
+magic:
+  # Включение отдельных заклинаний
+  spells:
+    fireball:
+      enabled: true
+      energy-cost: 20
+      cooldown: 3
+      damage: 8.0
+      explosion-power: 2.0
+
+    teleport:
+      enabled: true
+      energy-cost: 50
+      cooldown: 5
+      max-distance: 8
+      safe-teleport: true
+
+    shield:
+      enabled: true
+      energy-cost: 30
+      cooldown: 10
+      duration: 30
+      absorption-level: 1
+      resistance-level: 0
+
+    lightning:
+      enabled: true
+      energy-cost: 75
+      cooldown: 8
+      damage: 12.0
+      range: 50
+
+    heal:
+      enabled: true
+      energy-cost: 40
+      cooldown: 15
+      heal-amount: 8.0
+      regeneration-duration: 10
+
+    frostnova:
+      enabled: true
+      energy-cost: 60
+      cooldown: 12
+      radius: 8
+      slowness-duration: 8
+      damage: 3.0
+
+    winddash:
+      enabled: true
+      energy-cost: 30
+      cooldown: 6
+      velocity-multiplier: 3.0
+      trail-duration: 20
+
+    # NEW POWERFUL SPELLS
+    meteor:
+      enabled: true
+      energy-cost: 100
+      cooldown: 30
+      damage: 15.0
+      explosion-radius: 8
+      fire-spread: true
+      fall-time: 40
+
+    timewarp:
+      enabled: true
+      energy-cost: 120
+      cooldown: 45
+      self-speed-level: 3
+      self-haste-level: 2
+      enemy-slowness-level: 4
+      duration: 30
+      radius: 15
+
+    voidstrike:
+      enabled: true
+
+      energy-cost: 150
+
+      cooldown: 60
+
+      damage: 20.0
+
+      rift-count: 8
+
+      rift-radius: 4
+
+      wither-duration: 10
+
+      pull-strength: 0.5
+
+    chainlightning:
+      enabled: true
+      energy-cost: 80
+      cooldown: 12
+      max-jumps: 4
+      first-damage: 10.0
+      jump-damage: 8.0
+      jump-radius: 8
+
+    earthwall:
+      enabled: true
+      energy-cost: 45
+      cooldown: 20
+      width: 5
+      height: 3
+      duration: 10
+      material: COBBLESTONE
+
+    summonwolf:
+      enabled: true
+      energy-cost: 70
+      cooldown: 30
+      wolves: 2
+      health: 20.0
+      speed-duration: 60
+      resistance-duration: 60
+
+    gravitywell:
+      enabled: true
+      energy-cost: 65
+      cooldown: 18
+      radius: 6
+      duration: 6
+      pull-strength: 0.25
+      tick-interval: 2
+
+    phoenix:
+      enabled: true
+      energy-cost: 110
+      cooldown: 45
+      fire-resistance-duration: 45
+      regeneration-duration: 15
+      resistance-duration: 20
+      absorption-level: 2
+      absorption-duration: 30
+
+# ========================================
+# СИСТЕМА РУН
+# ========================================
+runes:
+  # Включить систему рун
+  enabled: true
+
+  # Максимальное количество рун у одного игрока
+  max-runes-per-player: 8
+
+  # Шанс получения руны из сокровищ подземелий (0.0-1.0)
+  treasure-drop-chance: 0.3
+
+  # Настройки отдельных рун
+  types:
+    FIRE:
+      enabled: true
+      energy-cost: 80
+      cooldown: 30
+      fire-resistance-duration: 60
+      damage-boost-duration: 30
+      fire-circle-duration: 5
+
+    WATER:
+      enabled: true
+      energy-cost: 70
+      cooldown: 45
+      heal-percentage: 0.5
+      water-breathing-duration: 120
+      dolphins-grace-duration: 60
+
+    EARTH:
+      enabled: true
+      energy-cost: 90
+      cooldown: 60
+      resistance-duration: 90
+      strength-duration: 45
+      mining-boost-duration: 60
+
+    AIR:
+      enabled: true
+      energy-cost: 60
+      cooldown: 25
+      speed-duration: 60
+      jump-duration: 60
+      levitation-duration: 3
+
+    DARKNESS:
+      enabled: true
+      energy-cost: 120
+      cooldown: 90
+      invisibility-duration: 45
+      night-vision-duration: 120
+      enemy-blindness-duration: 15
+
+    LIGHT:
+      enabled: true
+      energy-cost: 100
+      cooldown: 75
+      heal-radius: 15
+      heal-percentage: 0.3
+      undead-damage: 12.0
+
+    TIME:
+      enabled: true
+      energy-cost: 150
+      cooldown: 120
+      enemy-slowness-duration: 20
+      self-speed-duration: 30
+      radius: 12
+
+    SPACE:
+      enabled: true
+      energy-cost: 130
+      cooldown: 100
+      teleport-range: 30
+      portal-effects: true
+
+# ========================================
+# СИСТЕМА ПОДЗЕМЕЛИЙ
+# ========================================
+dungeons:
+  # Шанс генерации подземелья при добыче триггерных блоков
+  generation-chance: 0.05
+
+  # Максимальное количество активных подземелий
+  max-active: 5
+
+  # Время жизни подземелья (в минутах)
+  lifetime-minutes: 30
+
+  # Стоимость создания подземелья
+  creation-energy-cost: 150
+
+  # Награды за вход в подземелье
+  entry-rewards:
+    energy-exp: 20
+    night-vision-duration: 300
+
+  # Награды за сокровища
+  treasure-rewards:
+    energy: 200
+    energy-exp: 100
+    rune-chance: 0.3
+
+  # Настройки типов подземелий
+  types:
+    FIRE_CAVE:
+      enabled: true
+      guardian-count-min: 3
+      guardian-count-max: 5
+      loot-multiplier: 1.2
+      trap-chance: 0.3
+      special-blocks: [MAGMA_BLOCK, NETHER_BRICKS, FIRE]
+
+    ICE_TOMB:
+      enabled: true
+      guardian-count-min: 3
+      guardian-count-max: 4
+      loot-multiplier: 1.1
+      trap-chance: 0.25
+      special-blocks: [PACKED_ICE, BLUE_ICE, FROSTED_ICE]
+
+    SHADOW_VAULT:
+      enabled: true
+      guardian-count-min: 4
+      guardian-count-max: 6
+      loot-multiplier: 1.5
+      trap-chance: 0.4
+      special-blocks: [OBSIDIAN, BLACKSTONE, CRYING_OBSIDIAN]
+
+    CRYSTAL_CHAMBER:
+      enabled: true
+      guardian-count-min: 2
+      guardian-count-max: 4
+      loot-multiplier: 1.3
+      trap-chance: 0.2
+      special-blocks: [QUARTZ_BLOCK, AMETHYST_BLOCK, CALCITE]
+
+    ANCIENT_RUINS:
+      enabled: true
+      guardian-count-min: 4
+      guardian-count-max: 5
+      loot-multiplier: 1.4
+      trap-chance: 0.35
+      special-blocks:
+        [MOSSY_STONE_BRICKS, CRACKED_STONE_BRICKS, CHISELED_STONE_BRICKS]
+
+# ========================================
+# СИСТЕМА БОССОВ
+# ========================================
+bosses:
+  # Максимальное количество активных боссов
+  max-active: 1
+
+  # Стоимость призыва босса
+  summon-energy-cost: 200
+
+  # Множители характеристик босса
+  health-multiplier: 4.0
+  damage-multiplier: 1.5
+
+  # Настройки ИИ босса
+  ai:
+    ability-interval-seconds: 10
+    particle-interval-seconds: 2
+    health-announcement-interval-seconds: 30
+    teleport-range: 8
+    shockwave-radius: 8
+    shockwave-damage: 6.0
+
+  # Система наград
+  rewards:
+    # Минимальные награды для всех участников
+    base-energy-reward: 100
+    base-exp-reward: 50
+
+    # Максимальные награды (при 100% вкладе)
+    max-energy-reward: 600
+    max-exp-reward: 300
+
+    # Бонус для убийцы
+    killer-energy-bonus: 200
+    killer-exp-bonus: 100
+
+    # Пороги для получения предметов
+    rare-item-threshold: 0.3 # 30% урона
+    common-item-threshold: 0.1 # 10% урона
+
+# ========================================
+# МИРОВЫЕ РЕАКЦИИ
+# ========================================
+world-reactions:
+  # Включить систему мировых реакций
+  enabled: true
+
+  # Реакции на убийство животных
+  animal-kill-reactions:
+    enabled: true
+    negative-effect-chance: 0.1
+    effect-duration: 300
+
+  # Реакции на поджоги
+  fire-reactions:
+    enabled: true
+    punishment-chance: 0.15
+    rain-duration: 600
+
+  # Благодарность деревень
+  village-gratitude:
+    enabled: true
+    trading-bonus-chance: 0.2
+    discount-percentage: 0.1
+
+# ========================================
+# ПРОИЗВОДИТЕЛЬНОСТЬ
+# ========================================
+performance:
+  # Максимальное количество частиц для отображения одновременно
+  max-particles-per-effect: 50
+
+  # Интервал обновления скорборда (в тиках)
+  scoreboard-update-interval: 20
+
+  # Интервал проверки перезарядки энергии (в тиках)
+  energy-recharge-interval: 20
+
+  # Максимальное расстояние для проверки эффектов
+  max-effect-distance: 32
+
+  # Включить асинхронную обработку данных
+  async-data-processing: true
+
+# ========================================
+# ОТЛАДКА И ЛОГИРОВАНИЕ
+# ========================================
+debug:
+  # Логировать действия с энергией
+  log-energy-actions: false
+
+  # Логировать использование заклинаний
+  log-spell-usage: false
+
+  # Логировать события подземелий
+  log-dungeon-events: false
+
+  # Логировать действия боссов
+  log-boss-actions: false
+
+  # Показывать детальную информацию об ошибках
+  verbose-errors: true
+
+# ========================================
+# СОВМЕСТИМОСТЬ
+# ========================================
+compatibility:
+  # Версия Paper для оптимизации
+  target-paper-version: "1.21.8"
+
+  # Использовать новые Adventure API для сообщений
+  use-adventure-api: true
+
+  # Использовать новую систему атрибутов
+  use-new-attributes: true
+
+  # Включить поддержку компонентов
+  component-support: true
+
+# ========================================
+# СИСТЕМА МАГИЧЕСКИХ ПОСОХОВ
+# ========================================
+staffs:
+  # Включить систему посохов
+  enabled: true
+
+  # Визуальные эффекты посохов
+  particle-effects: true
+  particle-interval: 2 # seconds
+
+  # Настройки посохов по уровням
+  tiers:
+    apprentice:
+      energy-multiplier: 0.8 # 20% экономия энергии
+      unlock-cost: 50
+      required-level: 1
+      spells: [fireball, heal]
+
+    wizard:
+      energy-multiplier: 0.7 # 30% экономия
+      unlock-cost: 100
+      required-level: 5
+      spells: [fireball, teleport, heal, shield]
+
+    archmage:
+      energy-multiplier: 0.6 # 40% экономия
+      unlock-cost: 150
+      required-level: 10
+      spells: [fireball, teleport, heal, shield, lightning, frostnova]
+
+    grandmaster:
+      energy-multiplier: 0.5 # 50% экономия
+      unlock-cost: 200
+      required-level: 15
+      spells:
+        [
+          fireball,
+
+          teleport,
+
+          heal,
+
+          shield,
+
+          lightning,
+
+          chainlightning,
+          frostnova,
+
+          winddash,
+
+          meteor,
+
+          earthwall,
+          summonwolf,
+          gravitywell,
+        ]
+
+    celestial:
+      energy-multiplier: 0.4 # 60% экономия
+      unlock-cost: 250
+      required-level: 20
+      spells:
+        [
+          fireball,
+
+          teleport,
+
+          heal,
+
+          shield,
+
+          lightning,
+
+          chainlightning,
+          frostnova,
+
+          winddash,
+
+          meteor,
+
+          earthwall,
+          summonwolf,
+          gravitywell,
+          timewarp,
+
+          voidstrike,
+
+          phoenix,
+        ]
+
+# НЕ ИЗМЕНЯЙТЕ ЭТИ ЗНАЧЕНИЯ БЕЗ ПОНИМАНИЯ ИХ НАЗНАЧЕНИЯ
+# Файл конфигурации создан для EpicWorldCore v1.0.0
+# Автор: FX_MOLI
+# Paper 1.21.8 compatible
+# Версия с магическими посохами и новыми заклинаниями
